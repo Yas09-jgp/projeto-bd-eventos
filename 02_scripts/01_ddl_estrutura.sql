@@ -1,3 +1,5 @@
+use Eventos;
+
 create database Eventos;
 
 create table Organizadores(
