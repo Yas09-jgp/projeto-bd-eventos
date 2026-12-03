@@ -152,3 +152,16 @@ ON Eventos(id_local_evento);
 
 CREATE INDEX idx_pagamento_pedido 
 ON Pagamento(id_pedido);
+
+-- UPDATE e DELETE
+
+-- muda o status do evento 4 para encerrado
+-- UPDATE Eventos SET status_evento = 'Encerrado' WHERE id_evento = 4;
+
+-- muda o telefone do participante 12
+-- UPDATE Participantes SET telefone = '(11) 97001-9999' WHERE id_participante = 12;
+
+-- apaga primeiro os itens do pedido 6 e depois o pedido
+-- (se apagar o pedido antes da erro por causa da chave estrangeira)
+-- DELETE FROM Item_pedido WHERE id_pedido = 6;
+-- DELETE FROM Pedidos WHERE id_pedido = 6;
