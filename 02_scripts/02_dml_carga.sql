@@ -1,7 +1,6 @@
 USE Eventos;
 
 
-
 INSERT INTO Organizadores
 (id_organizador, nome_organizador, tipo_pessoa, documento, email, telefone)
 VALUES
