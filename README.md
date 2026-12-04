@@ -7,7 +7,7 @@
     • Fernando Ribeiro — RGM: 11261505663
     • Luã Higor Damásio — RGM: 11262502064
 
-## O que usamos
+## Ferramentas
 - GitHub
 - MySQL Workbench
 - Banco de dados Eventos
