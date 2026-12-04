@@ -167,3 +167,4 @@ ON Pagamento(id_pedido);
 -- (se apagar o pedido antes da erro por causa da chave estrangeira)
 -- DELETE FROM Item_pedido WHERE id_pedido = 6;
 -- DELETE FROM Pedidos WHERE id_pedido = 6;
+
