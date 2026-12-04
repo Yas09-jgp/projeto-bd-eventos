@@ -110,3 +110,4 @@ ORDER BY lotacao_pct DESC;
 SELECT * FROM vw_resumo_financeiro_eventos;
 
 SELECT * FROM vw_detalhe_ingressos_participante;
+
