@@ -34,3 +34,4 @@ UPDATE Lotes SET preco_unitario = 90.00 WHERE id_lote = 1;
 
 -- log da alteracao de preco
 SELECT * FROM Log_alteracao_preco;
+
